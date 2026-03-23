@@ -1,0 +1,22 @@
+1. Ensure you have all the required python packages installed.
+    - pip install -r requirements.txt  (this utility syntax requires python 3)
+2. Place OCC excel file in the root directory
+3. Place VID Diff .csv file generated from VID diff application (http://vm-esx69-j10/), include this for possibly more PR mapping coverage (optional).
+4. Update prList.txt to include the delta PRs.
+5. modify config.txt for your use case.
+    a. occ=Your occ filename (required)
+    b. prior_sw=current software version
+    c. target_sw=target software version
+    d. customer=Customer name
+    e. platform=Tool name
+    f. tool_type=Tool type/config
+    g. exclude_added_vids=(true or false, if set to true only modified and removed vids will be included in the pdf report, added vids will be excluded. This does not apply to Config Options and ConfigVariables)
+    h. vid_diff=.csv file generated from vid diff app filename
+    i. target_branch= target SP branch
+    j. enable_ai_matching=true (requires azure openai ssl certificate update)
+6. Run "python app.py" to execute the script.
+7. Deliverables (output)
+    a. DeltaReport.pptx
+    b. {occ filename}_mapped.xlsx (PR mapping excludes mapping from VID Diff App)
+    c. Output_PR_Map.csv/Output_PR_Map_AI_Enhanced.csv (PR mapping without any substitution from VID diff app .csv file)
+    d. filtered_mapped_occ.xlsx (PR mapping combines mapping from VID diff app .csv file and Output_PR_Map.csv)

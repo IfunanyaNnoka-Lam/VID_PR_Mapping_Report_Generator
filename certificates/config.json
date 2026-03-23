@@ -1,0 +1,9 @@
+{
+    "phabricator": {
+        "api_token": "api-wszn7yleajyanbn2kxcqmy6xhsq2"
+    },
+    "openai": {
+        "api_key": "ef13d0cc1e60418e8b830800e9afb98d",
+        "api_base": "https://dfapidmdev-gw.lamrc.net/"
+    }
+}

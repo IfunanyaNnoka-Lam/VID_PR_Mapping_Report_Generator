@@ -1,0 +1,12 @@
+occ=OCC_SP34-HF6-P1_From_SP31-HF11-P1.1.xlsx
+prior_sw=SP31-HF11-P1.1
+target_sw=SP34-HF6-P1
+customer=MICRON-F4
+platform=8900
+tool_type=Vantex
+exclude_added_vids=true
+vid_diff=VID_Diff_App_Report.csv
+target_branch=SP34
+enable_ai_matching=true
+occ_mapped=OCC_SP34-HF6-P1_From_SP31-HF11-P1.1_mapped_AI.xlsx
+summary_tables=OCC_SP34-HF6-P1_From_SP31-HF11-P1.1.xlsx_summary_tables.pptx

@@ -1,0 +1,19 @@
+Suggestions: suggest user
+
+what setting is applicable to the chamber type.
+
+ask openai what chamber type need to be installed for Corvus.
+
+what list of PRs related to Corvus. for each value for option setting, what
+kind of configuration do you need? ie. what calls for config V1 v2, etc.
+
+what is default setting? 
+
+
+
+
+how do i make that connection between each data? (between phab and IPLM) 
+
+how does it fill in the picture for me?
+
+ie. How is akara related to corvus?
